@@ -1,14 +1,9 @@
-
 streamlit
 numpy
 pandas
 scikit-learn
 scipy
-statsmodels
-feature-engine
 joblib
 SQLAlchemy
-pyMySQL
-matplotlib
-seaborn
+PyMySQL
 openpyxl
